@@ -1,0 +1,98 @@
+[
+  {
+    "index": 1,
+    "file": "assets/images/01.jpeg",
+    "bytes": 194414,
+    "sha256": "a53f09bc005c01873a2d8e4ba4c6b18f09ecbbc8289e5de42ef255d84a69f172"
+  },
+  {
+    "index": 2,
+    "file": "assets/images/02.jpeg",
+    "bytes": 70714,
+    "sha256": "f56d06b5c0caef4a8eb2911c1620ca2e13d97f8c243bf638a6f1740d0c15f9e7"
+  },
+  {
+    "index": 3,
+    "file": "assets/images/03.jpeg",
+    "bytes": 81834,
+    "sha256": "e67994e0ca5c0fb33aba88dd0f50e0cc1c49805214b5d7823c78139214d18395"
+  },
+  {
+    "index": 4,
+    "file": "assets/images/04.jpeg",
+    "bytes": 95971,
+    "sha256": "3ca29e6318e63fc3ab4fcc4c40831a5920fdbc65994c120f46a24541dced56c1"
+  },
+  {
+    "index": 5,
+    "file": "assets/images/05.jpeg",
+    "bytes": 62217,
+    "sha256": "4cd0e5aaa0a806002da25c5fb332c4106e51401ec8ee38d7e4e53ed3796512da"
+  },
+  {
+    "index": 6,
+    "file": "assets/images/06.jpeg",
+    "bytes": 56945,
+    "sha256": "f725b77d0e1b8c5ad7b16ab351d9b622f501871983c217e77700a78c28a08580"
+  },
+  {
+    "index": 7,
+    "file": "assets/images/07.jpeg",
+    "bytes": 51880,
+    "sha256": "b7033b9358c5e1b4936ffbd4017b46e732f75b891e586dc71685b8a20c4cf700"
+  },
+  {
+    "index": 8,
+    "file": "assets/images/08.jpeg",
+    "bytes": 174960,
+    "sha256": "ac09a713f009a6cec29024c56c72a7c95faf0c5aeeae9d9f594b1091f2eaecdd"
+  },
+  {
+    "index": 9,
+    "file": "assets/images/09.jpeg",
+    "bytes": 104920,
+    "sha256": "5fbc914acca1e5f72a76822ae2a2d1a88a8f31686c1dc4bce22efa648148d962"
+  },
+  {
+    "index": 10,
+    "file": "assets/images/10.jpeg",
+    "bytes": 155352,
+    "sha256": "0e8e1e5a0e7ed2a927425d379b8651f29b8e86c2ab0d2389b48cdd3374d40bd7"
+  },
+  {
+    "index": 11,
+    "file": "assets/images/11.jpeg",
+    "bytes": 69499,
+    "sha256": "9d1a2e10f58dfbe36b95d6689575294f66faaeeb999d8d39e5ffac6e348f01b8"
+  },
+  {
+    "index": 12,
+    "file": "assets/images/12.jpeg",
+    "bytes": 111155,
+    "sha256": "cff920c87bb65c6e881ed998d4f1b68111f7abe3724238c76be51b50ac477ab0"
+  },
+  {
+    "index": 13,
+    "file": "assets/images/13.jpeg",
+    "bytes": 95225,
+    "sha256": "30721b91fb6c60eaa55705f5dd92f18571feba2e841d8e7e37ae1201f8348286"
+  },
+  {
+    "index": 14,
+    "file": "assets/images/14.jpeg",
+    "bytes": 112019,
+    "sha256": "d8cf724be02418eface89ee3023ed01c0a46b813e62aa0eccfaad1b5e91bc882"
+  },
+  {
+    "index": 15,
+    "file": "assets/images/15.jpeg",
+    "bytes": 145472,
+    "sha256": "fc74e4c492983d64b08290de5342ab7700b0da281c6cb21cf1765bdc44438a15"
+  },
+  {
+    "index": 16,
+    "file": "assets/images/16.jpeg",
+    "bytes": 141564,
+    "sha256": "e03a3f059a61fc0f36cdd533865d10101cdeb6e17619bdf8bb40341e03f61e97"
+  }
+]
